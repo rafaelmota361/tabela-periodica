@@ -1,0 +1,31 @@
+*{margin: 0;}
+table{width:90% ;
+margin: auto;
+height: 97vh;
+margin-top: 3vh;
+max-width: 100%;
+overflow-x: auto;}
+td{height: 7vh;
+width: 5%;}
+.borda{
+border: solid;
+border-radius: 3px;
+text-align: center;
+}
+div{text-align: left;}
+
+.quadradinho {
+    border: 2px solid;
+}
+
+
+.nao-metais { background: #9cdb84; }
+.gases-nobres { background: #75b4e3; }
+.alcalinos { background: #f7e14d; }
+.alcalino-terrosos { background: #eee12d; }
+.lantanideos { background: #92d8e0; }
+.actinidios { background: #e5b3d1; }
+.outros-metais { background-color: #92b0ad; }
+.halogenios { background-color: #406060; }
+.metais-transicao { background-color: #eb9a9a; }
+.semimetais { background-color: #5da395; }
